@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestro Universo 💖</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- Cielo estrellado de fondo -->
+<div id="stars-container"></div>
+
+<!-- Pantalla de bienvenida -->
+<div id="welcome-screen">
+    <div class="welcome-content">
+        <h1 class="welcome-title">Bienvenida a Nuestro Universo 💫</h1>
+        <p class="welcome-message">El amor es más bonito cuando estás con la persona correcta</p>
+        <button class="welcome-btn" onclick="mostrarContenidoPrincipal()">Siguiente ➜</button>
+    </div>
+</div>
+
+<div class="container" style="display: none;">
+
+<h1>Bienvenida a Nuestro Universo 💫</h1>
+
+<button id="amorBtn" onclick="amor()">Descubre si te amo o no</button>
+<button id="azarBtn" onclick="azar()">Prueba tu suerte</button>
+<button id="razonesBtn" onclick="mostrarRazon()">Razones por las que te amo 💕</button>
+<button id="cartaBtn" onclick="mostrarCarta()">Carta secreta 💌</button>
+
+<div id="result"></div>
+
+<div class="letter-container" id="letterBox">
+<div class="envelope" id="envelope">
+<div class="flap"></div>
+<div class="letter" id="letterText"></div>
+</div>
+</div>
+
+<hr style="margin:40px 0; opacity:0.3;">
+
+<h2>¿Me quieres? 💖</h2>
+<p id="noCounter"></p>
+
+<button id="yesBtn" onclick="yesLove()">Sí 💞</button>
+<button id="noBtn" onclick="noLove()">No 😢</button>
+
+<div style="margin-top: 30px;">
+<button id="poemaBtn" onclick="mostrarPoema()">Leer un poema para ti 📜</button>
+</div>
+
+</div>
+
+<div id="celebration">
+💖 ¿Viste? Sabía que te morías por este menorcito 💖<br>
+(Él tiene un encanto) ✨
+</div>
+
+<audio id="backgroundMusic" loop autoplay>
+<source src="Manuel Medrano - Una y Otra Vez [Lyric Video].mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
